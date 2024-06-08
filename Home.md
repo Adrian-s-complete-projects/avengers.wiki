@@ -4,4 +4,4 @@ Hello wiki :3
 
 
 ### For more information
-Write me here.
+[Write me here](Contact)
